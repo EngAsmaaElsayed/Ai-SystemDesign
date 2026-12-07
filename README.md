@@ -4,6 +4,8 @@ My study notes for **System Design**, **Software Architecture** and **AI / Machi
 
 مذاكرتي في السيستم ديزاين والـ AI — مترتبة بالترتيب اللي يتذاكر بيه.
 
+**Videos & books to study from / مصادر المذاكرة:** [RESOURCES.md](RESOURCES.md) (Linear Algebra, Statistics, ML & Deep Learning)
+
 ---
 
 ## Study order / ترتيب المذاكرة
