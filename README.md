@@ -38,6 +38,9 @@ Each folder is numbered, and the files inside are numbered too. Start from `01` 
 - [ ] [AI / ML Study Notes](04-AI-and-ML/02-AI-ML-Study-Notes.pdf)
 - [ ] [LLM Notes](04-AI-and-ML/03-LLM-Notes.pdf): comparisons and interview questions
 - [ ] [Python AI & Queue Processing](04-AI-and-ML/04-Python-AI-Queue-Processing.pdf)
+- [ ] [Python & AI Notes](04-AI-and-ML/05-Python-and-AI-Notes.pdf): why Python leads AI, queues & workers, GPU scaling, idempotency
+- [ ] [Neural Networks & Training: Interview Prep](04-AI-and-ML/06-Neural-Networks-Training-Interview-Prep.pdf): full Q&A with answers (AR/EN)
+- [ ] [Neural Networks & Training: Quick Review](04-AI-and-ML/07-Neural-Networks-Training-Quick-Review.pdf): short summary for revision before an interview
 
 ---
 
