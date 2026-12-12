@@ -28,6 +28,7 @@ Each folder is numbered, and the files inside are numbered too. Start from `01` 
 - [ ] [Monolith → Microservices: Notes v2](02-Monolith-and-Microservices/06-Monolith-to-Microservices-Notes-v2.pdf)
 - [ ] [Monolith → Microservices: Bilingual Guide (AR/EN)](02-Monolith-and-Microservices/07-Monolith-to-Microservices-Bilingual-Guide.pdf)
 - [ ] [Event-Driven Architecture (EDA)](02-Monolith-and-Microservices/08-Event-Driven-Architecture-EDA.pdf): components, Pub/Sub vs Queue, Outbox, Idempotency, Retry + DLQ, Tracing, Eventual Consistency + interview Q&A and quiz
+- [ ] [Serverless Architecture](02-Monolith-and-Microservices/09-Serverless-Architecture.pdf): what serverless is, Vapor vs Forge vs Laravel Cloud, Laravel + Lambda image processing (Pre-signed URL, S3, SQS) with code, IaC + interview Q&A and quiz
 
 ### 3. System Design Case Studies — [`03-System-Design-Case-Studies`](03-System-Design-Case-Studies)
 
