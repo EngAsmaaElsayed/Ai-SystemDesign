@@ -17,6 +17,7 @@ Each folder is numbered, and the files inside are numbered too. Start from `01` 
 - [ ] [System Design Notes](01-System-Design-Basics/01-System-Design-Notes.pdf): what system design is, core concepts
 - [ ] [System Design Book](01-System-Design-Basics/02-System-Design-Book.pdf): the longer reference
 - [ ] [Software Architect Rules](01-System-Design-Basics/03-Software-Architect-Rules.pdf)
+- [ ] [Stateless vs Stateful](01-System-Design-Basics/04-Stateless-vs-Stateful.pdf): JWT vs server sessions, sticky sessions vs Redis, the hybrid design, making Laravel stateless + interview Q&A, design scenario and quiz
 
 ### 2. Monolith & Microservices — [`02-Monolith-and-Microservices`](02-Monolith-and-Microservices)
 
