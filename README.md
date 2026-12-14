@@ -18,6 +18,7 @@ Each folder is numbered, and the files inside are numbered too. Start from `01` 
 - [ ] [System Design Book](01-System-Design-Basics/02-System-Design-Book.pdf): the longer reference
 - [ ] [Software Architect Rules](01-System-Design-Basics/03-Software-Architect-Rules.pdf)
 - [ ] [Stateless vs Stateful](01-System-Design-Basics/04-Stateless-vs-Stateful.pdf): JWT vs server sessions, sticky sessions vs Redis, the hybrid design, making Laravel stateless + interview Q&A, design scenario and quiz
+- [ ] [Stateless vs Stateful: Q&A](01-System-Design-Basics/05-Stateless-vs-Stateful-QA.pdf): the seven interview questions with English answers and an Egyptian Arabic explanation of where the state lives and what happens if the server dies
 
 ### 2. Monolith & Microservices — [`02-Monolith-and-Microservices`](02-Monolith-and-Microservices)
 
@@ -30,6 +31,7 @@ Each folder is numbered, and the files inside are numbered too. Start from `01` 
 - [ ] [Monolith → Microservices: Bilingual Guide (AR/EN)](02-Monolith-and-Microservices/07-Monolith-to-Microservices-Bilingual-Guide.pdf)
 - [ ] [Event-Driven Architecture (EDA)](02-Monolith-and-Microservices/08-Event-Driven-Architecture-EDA.pdf): components, Pub/Sub vs Queue, Outbox, Idempotency, Retry + DLQ, Tracing, Eventual Consistency + interview Q&A and quiz
 - [ ] [Serverless Architecture](02-Monolith-and-Microservices/09-Serverless-Architecture.pdf): what serverless is, Vapor vs Forge vs Laravel Cloud, Laravel + Lambda image processing (Pre-signed URL, S3, SQS) with code, IaC + interview Q&A and quiz
+- [ ] [Kafka & Serverless Q&A](02-Monolith-and-Microservices/10-Kafka-and-Serverless-Interview-QA.pdf): nine questions with the answers explained in Arabic, plus the Lambda timeout correction
 
 ### 3. System Design Case Studies — [`03-System-Design-Case-Studies`](03-System-Design-Case-Studies)
 
