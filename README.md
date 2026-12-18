@@ -54,7 +54,7 @@ Each folder is numbered, and the files inside are numbered too. Start from `01` 
 
 Voice mock interviews with the questions, my answers and the model answers, in Egyptian Arabic. Each one ends with the questions alone so I can be quizzed again.
 
-- [ ] [Databases Interview — 18 Dec 2026](05-Mock-Interviews/01-Databases-Interview-2026-12-18.md): 18 questions on SQL vs NoSQL, DB types, caching & Redis, indexes, locking, replication, denormalization, sharding, consistent hashing and Saga + concept explanations, the two article summaries, my evaluation and a glossary
+- [ ] [Databases Interview — 18 Dec 2026 (PDF)](05-Mock-Interviews/01-Databases-Interview-2026-12-18.pdf) · [Markdown](05-Mock-Interviews/01-Databases-Interview-2026-12-18.md): 18 questions on SQL vs NoSQL, DB types, caching & Redis, indexes, locking, replication, denormalization, sharding, consistent hashing and Saga + concept explanations, the two article summaries, my evaluation and a glossary
 
 ---
 
